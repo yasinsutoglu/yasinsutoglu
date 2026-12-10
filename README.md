@@ -5,7 +5,7 @@
 - 🏢 I'm currently working as **Freelance Data Scientist/AI Engineer on DL speciality**.
 - 👨‍💻 I had worked as a System Engineer in Defence Industry before having continued in Software Career.
 - ⚙️ I use daily: `Python`, `Pandas & Sckit-learn & Keras etc. Libs`, `js`, `react.js`,  `GoogleColab`, `pycharm`, `vscode` , `AzureDevops` , `linux`, `PostgreSQL`, `Docker&Kubernetes`. 
-- 🌍 I'm rarely active within the **Kodluyoruz Community** and **Miuul Community**
+- 🌍 I'm rarely active within the **Miuul Community**
 - 🌱 Learning all about **Open Source**
 - 🌱 Currently learning about **Robotics in Msc Program**
 - 💬 Ping me about  **Python Backend and Neural Networks & Computer Vision, Robotics, DAQ and Signal Processing**,
