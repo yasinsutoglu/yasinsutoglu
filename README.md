@@ -7,8 +7,8 @@
 - ⚙️ I use daily: `Python`, `Pandas & Sckit-learn & Keras etc. Libs`, `js`, `react.js`,  `GoogleColab`, `pycharm`, `vscode` , `AzureDevops` , `linux`, `PostgreSQL`, `Docker&Kubernetes`. 
 - 🌍 I'm rarely active within the **Kodluyoruz Community** and **Miuul Community**
 - 🌱 Learning all about **Open Source**
-- 🌱 Currently learning about **Generative AI**
-- 💬 Ping me about  **Python Backend and AI Development, JavaScript, React.js, Node.js,**,
+- 🌱 Currently learning about **Robotics in Msc Program**
+- 💬 Ping me about  **Python Backend and Neural Networks & Computer Vision, Robotics, DAQ and Signal Processing**,
 - 📫 Reach me from e-mail
 
  <!--<p align="center">
